@@ -29,7 +29,7 @@ Model dikembangkan sebagai bagian dari karya tulis ilmiah.
 
 ## Data
 
-`backend/dataset.csv` berisi 224 baris data tahunan 1993–2020 untuk delapan provinsi: Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, dan Lampung.
+`backend/dataset.csv` berisi 224 baris data tahunan 1993-2020 untuk delapan provinsi: Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, dan Lampung.
 
 | Kolom | Keterangan |
 |-------|------------|
@@ -103,7 +103,7 @@ Buka <http://127.0.0.1:5000/> di browser.
 
 | Method | Endpoint | Keterangan |
 |--------|----------|------------|
-| `POST` | `/predict` | Menerima JSON `Provinsi`, `Tahun`, `Luas_Panen`, `Curah_hujan`, `Kelembapan`, `Suhu_rata_rata`; mengembalikan `prediction`. |
+| `POST` | `/predict` | Menerima JSON `Provinsi`, `Tahun`, `Luas_Panen`, `Curah_hujan`, `Kelembapan`, `Suhu_rata_rata`, mengembalikan `prediction`. |
 | `GET` | `/visualization_data` | Data grafik batang, grafik garis, dan matriks korelasi. |
 
 Contoh permintaan:
